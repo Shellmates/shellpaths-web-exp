@@ -24,7 +24,8 @@ By the end of this session, participants will understand the fundamental concept
 - [6. Web Application Architecture](#6-web-application-architecture)
 - [7. Front End vs Back End](#7-front-end-vs-back-end)
 - [8. Security Testing Approaches](#8-security-testing-approaches)
-- [9. Resources and Next Steps](#9-resources-and-next-steps)
+- [9. Challenge](#9-challenge)
+- [10. Resources and Next Steps](#9-resources-and-next-steps)
 
 ---
 
@@ -442,9 +443,12 @@ Understanding different testing methodologies helps you choose the right approac
 
 ---
 
-## 9. Resources and Next Steps
+## 9. Challenge
+i made a small challenge you can find it here [challenge](./demo/app.py)
 
-### 9.1 Learning and Practice Resources
+## 10. Resources and Next Steps
+
+### 10.1 Learning and Practice Resources
 
 - [MDN Web Docs](https://developer.mozilla.org/) — Comprehensive documentation for HTTP, HTML, CSS, and JavaScript
 - [PortSwigger Web Security Academy](https://portswigger.net/web-security) — Learn about vulnerabilities and practice exploitation techniques (arguably the best resource)
@@ -452,7 +456,7 @@ Understanding different testing methodologies helps you choose the right approac
 - [HackTheBox Academy](https://academy.hackthebox.com/) — Structured learning paths with practical exercises 
 
 
-### 9.2 Homework for Attendees (Optional)
+### 10.2 Homework for Attendees (Optional)
 
 1. Practice using cURL to fetch pages and inspect headers
 2. Use Browser DevTools to analyze different websites
