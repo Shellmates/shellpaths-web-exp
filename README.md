@@ -18,6 +18,16 @@ Whether you are a complete beginner or looking to solidify your understanding of
   - Security Testing Methodologies (Blackbox, Whitebox, Greybox)
   - Essential Tools (Browser DevTools, cURL, Burp Suite)
 
+### [Session 02: Reconnaissance and Enumeration](./session02/)
+**Focus:** Active Recon and Enumeration
+- **Topics Covered:**
+  - SecLists setup and key wordlists
+  - Directory and file fuzzing with ffuf
+  - Recursive fuzzing for nested paths
+  - Parameter and value fuzzing
+  - Virtual host and subdomain fuzzing
+  - Filtering and interpreting fuzzing output
+
 ### Upcoming Sessions
 *Stay tuned for future workshops in this series! We plan to cover topics such as:*
 - OWASP Top 10 Vulnerabilities

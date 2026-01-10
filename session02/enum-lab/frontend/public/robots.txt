@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /ui-playground
+Disallow: /component-notes.txt
+
+Sitemap: http://shellblog.com/sitemap.xml

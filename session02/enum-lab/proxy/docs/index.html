@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Admin Host</title>
+    <style>
+      body {
+        margin: 0;
+        font-family: "Space Mono", "Fira Code", "Menlo", "Consolas", monospace;
+        background: #f7f2e8;
+        color: #1f2a2e;
+      }
+      main {
+        max-width: 920px;
+        margin: 0 auto;
+        padding: 48px 20px;
+      }
+      .card {
+        background: #ffffff;
+        border-radius: 16px;
+        padding: 24px;
+        box-shadow: 0 10px 20px rgba(31, 42, 46, 0.12);
+      }
+      a {
+        color: #d65b2f;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <div class="card">
+        <h1>Admin virtual host</h1>
+        <p>This static site is served directly by the reverse proxy.</p>
+        <p>Host header: <code>admin.shellblog.com</code></p>
+        <p>Available virtual hosts: <code>admin.shellblog.com</code> and <code>staff.shellblog.com</code>.</p>
+        <p><a href="/guide.html">Admin guide</a></p>
+      </div>
+    </main>
+  </body>
+</html>

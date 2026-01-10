@@ -1,0 +1,12 @@
+{
+  "keys": [
+    {
+      "kty": "RSA",
+      "kid": "lab-key-1",
+      "use": "sig",
+      "alg": "RS256",
+      "n": "sXchEXAMPLElabkeypayload",
+      "e": "AQAB"
+    }
+  ]
+}
